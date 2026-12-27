@@ -3,7 +3,7 @@ class DebtsPage extends HTMLElement {
     this.innerHTML = `
       <section class="page-section" id="page-debts">
         <div class="page-heading heading-with-action">
-          <div><p class="eyebrow">SỔ GHI NHỚ</p><h1>Sổ công nợ</h1><p class="heading-subtitle">Theo dõi khoản khách hàng mua thiếu và thanh toán.</p></div>
+          <div><h1>Sổ công nợ</h1><p class="heading-subtitle">Theo dõi khoản khách hàng mua thiếu và thanh toán.</p></div>
           <button class="button button-primary" data-action="add-debt"><span>＋</span> Ghi nợ mới</button>
         </div>
         <div class="stats-grid compact-stats">

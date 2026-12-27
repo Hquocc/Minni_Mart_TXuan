@@ -3,7 +3,7 @@ class ProductsPage extends HTMLElement {
     this.innerHTML = `
       <section class="page-section" id="page-products">
         <div class="page-heading heading-with-action">
-          <div><p class="eyebrow">KHO HÀNG CỦA BẠN</p><h1>Sản phẩm</h1><p class="heading-subtitle">Quản lý các mặt hàng đang có tại cửa hàng.</p></div>
+          <div><h1>Sản phẩm</h1><p class="heading-subtitle">Quản lý các mặt hàng đang có tại cửa hàng.</p></div>
           <button class="button button-primary" data-action="add-product"><span>＋</span> Thêm sản phẩm</button>
         </div>
         <div class="toolbar panel">

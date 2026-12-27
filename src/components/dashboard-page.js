@@ -4,7 +4,6 @@ class DashboardPage extends HTMLElement {
       <section class="page-section active" id="page-overview">
         <div class="page-heading heading-with-action">
           <div>
-            <p class="eyebrow" id="greeting-date"></p>
             <h1><span id="greeting-title"></span> <span class="wave">✿</span></h1>
             <p class="heading-subtitle">Cùng xem cửa hàng nhỏ của bạn hôm nay nhé.</p>
           </div>

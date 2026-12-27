@@ -562,11 +562,6 @@ function renderGreeting() {
   const adminName = store.admin.name.trim().split(/\s+/)[0] || "Admin";
 
   document.querySelector("#greeting-title").textContent = `Chào buổi ${period}, ${adminName}`;
-  document.querySelector("#greeting-date").textContent = new Intl.DateTimeFormat("vi-VN", {
-    weekday: "long",
-    day: "2-digit",
-    month: "long"
-  }).format(now).toLocaleUpperCase("vi");
 }
 
 function addUnassignedCollectedTotalToToday() {

@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
   --ink: #413743;
-  --muted: #9c909b;
+  --muted: #746b72;
   --line: #f0e9ed;
   --pink: #e987aa;
-  --pink-dark: #d66f96;
+  --pink-dark: #a9446a;
   --pink-pale: #fff1f6;
   --surface: #fff;
   --canvas: #fffafc;
@@ -709,6 +709,79 @@ h1 { font-size: 30px; }
   .order-summary strong { font-size: 14px; }
   .app-dialog .upload-button { font-size: 12px; }
 }
+
+/* Accessible text colors */
+.brand-mark { color: #983f61; }
+.nav-link { color: #706772; }
+.nav-link.active { color: #a9446a; }
+.nav-count { color: #746b72; }
+.profile-avatar,
+.topbar-avatar { color: #7a3d57; }
+.nav-caption,
+.nav-count,
+.profile-button small,
+.breadcrumb,
+.breadcrumb-home,
+.today-label,
+.heading-subtitle,
+.panel-heading p,
+.stat-top,
+.stat-foot,
+.chart-y-labels,
+.chart-x-labels,
+.chart-legend,
+.revenue-last-day span,
+.daily-revenue-heading span,
+.daily-revenue-row span,
+.daily-revenue-row small,
+.quick-actions small,
+.result-count,
+.pagination-summary,
+.pagination-ellipsis,
+.page-footer,
+thead,
+.unit-intro p,
+.unit-card small,
+.form-hint,
+.image-help,
+.order-product-hint,
+.order-product-result small,
+.order-product-empty,
+.order-summary span,
+.empty-state p { color: #746b72; }
+
+.nav-link { color: #706772; }
+.nav-link.active { color: #a9446a; }
+.profile-avatar,
+.topbar-avatar { color: #7a3d57; }
+.eyebrow { color: #a9446a; }
+.button-primary { background: #a9446a; color: #fff; }
+.button-primary:hover { background: #923955; }
+.button-soft { color: #963d5c; }
+.text-button,
+.breadcrumb-home:hover,
+.profile-button:hover strong,
+.profile-button:focus-visible strong,
+.pagination-button:hover:not(:disabled),
+.pagination-button.active,
+.revenue-last-day strong,
+.overview-debt-table td strong { color: #963d5c; }
+thead { color: #746b72; }
+.daily-revenue-row strong { color: #5d535e; }
+.product-cell small { color: #746b72; }
+.search-box input::placeholder,
+.form-field input::placeholder,
+.form-field textarea::placeholder,
+.order-product-search::placeholder { color: #746b72; }
+.search-box input::placeholder { opacity: 1; }
+.positive { color: #397d5c; }
+.warning { color: #9a5d25; }
+.stock-badge { color: #397d5c; }
+.status-badge.paid { color: #397d5c; }
+.stock-badge.low,
+.status-badge.debt,
+.status-badge.pending { color: #965719; }
+.page-footer span span { color: #963d5c; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

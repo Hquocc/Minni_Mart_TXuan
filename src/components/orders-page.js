@@ -3,7 +3,7 @@ class OrdersPage extends HTMLElement {
     this.innerHTML = `
       <section class="page-section" id="page-orders">
         <div class="page-heading heading-with-action">
-          <div><p class="eyebrow">BÁN HÀNG</p><h1>Đơn hàng</h1><p class="heading-subtitle">Theo dõi các giao dịch bán hàng tại cửa hàng.</p></div>
+          <div><h1>Đơn hàng</h1><p class="heading-subtitle">Theo dõi các giao dịch bán hàng tại cửa hàng.</p></div>
           <button class="button button-primary" data-action="add-order"><span>＋</span> Tạo đơn hàng</button>
         </div>
         <div class="stats-grid compact-stats">
