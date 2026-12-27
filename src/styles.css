@@ -783,6 +783,13 @@ thead { color: #746b72; }
 .status-badge.pending { color: #965719; }
 .page-footer span span { color: #963d5c; }
 
+.button-quiet { color: #625a62; }
+.chart-summary span { min-height: 22px; display: inline-flex; align-items: center; font-size: 11px; }
+.order-debt-option .order-debt-label { font-size: 12px; }
+.order-debt-option small { color: #746b72; font-size: 11px; line-height: 1.5; }
+.order-summary strong { color: #963d5c; }
+.order-debt-option { min-width: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
