@@ -543,6 +543,173 @@ tbody tr:last-child td { border-bottom: 0; }
   .chart-y-labels, .chart-x-labels { font-size: 8px; }
 }
 
+/* Readable text sizes across desktop and mobile */
+body { font-size: 16px; }
+.brand strong { font-size: 22px; }
+.brand small,
+.store-chip small,
+.profile-button small,
+.nav-caption,
+.nav-count,
+.breadcrumb,
+.today-label,
+.eyebrow,
+.heading-subtitle,
+.panel-heading p,
+.stat-top,
+.stat-foot,
+.chart-y-labels,
+.chart-x-labels,
+.chart-legend,
+.revenue-last-day span,
+.daily-revenue-heading,
+.daily-revenue-row span,
+.daily-revenue-row small,
+.quick-actions small,
+.text-button,
+.result-count,
+.pagination-summary,
+.pagination-ellipsis,
+.page-footer,
+.unit-intro p,
+.unit-card small,
+.form-hint,
+.image-help,
+.order-product-hint,
+.order-product-result small,
+.order-product-empty,
+.order-summary span,
+.empty-state p { font-size: 12px; }
+
+.store-chip strong,
+.nav-link,
+.profile-button strong,
+.button,
+.stock-badge,
+.status-badge,
+.pagination-button,
+.unit-card strong,
+.form-field label,
+.order-product-result strong,
+.order-summary strong,
+.toast,
+.print-actions .button { font-size: 13px; }
+
+.store-avatar,
+.profile-avatar,
+.topbar-avatar,
+.quick-actions strong,
+.daily-revenue-row strong,
+.product-cell strong,
+.panel-heading h2,
+.unit-intro strong,
+.order-summary strong { font-size: 14px; }
+
+th { font-size: 11px; }
+td,
+.overview-debt-table td,
+#page-products .data-panel td,
+#page-debts .data-panel td,
+.recent-panel td,
+.debt-chart-customer,
+.debt-chart-row > strong,
+.debt-details-summary,
+.debt-detail-items li,
+.debt-detail-note { font-size: 13px; }
+
+.stat-card > strong { font-size: 26px; }
+.chart-summary strong { font-size: 23px; }
+.revenue-last-day strong { font-size: 16px; }
+h1 { font-size: 30px; }
+.dialog-heading h2 { font-size: 23px; }
+.search-box input,
+.select-small,
+.filter-select,
+.form-field input,
+.form-field select,
+.form-field textarea,
+.order-line-row select,
+.order-line-row input,
+.order-product-search,
+.upload-button { font-size: 15px; }
+
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  h1 { font-size: clamp(23px, 7vw, 28px); }
+  .heading-subtitle { font-size: 14px; }
+  .nav-link,
+  .sidebar.open .nav-link { font-size: 14px; }
+  .breadcrumb { font-size: 12px; }
+  .brand strong { font-size: 21px; }
+  .brand small { font-size: 12px; }
+  .store-chip strong { font-size: 13px; }
+  .store-chip small { font-size: 12px; }
+  .stat-card > strong { font-size: 20px; }
+  .stat-top,
+  .stat-foot { font-size: 12px; }
+  .panel-heading h2 { font-size: 16px; }
+  .panel-heading p { font-size: 13px; }
+  .quick-actions strong,
+  .top-quick-panel .quick-actions strong { font-size: 14px; }
+  .quick-actions small,
+  .top-quick-panel .quick-actions small { font-size: 12px; }
+  .daily-revenue-heading,
+  .daily-revenue-row strong,
+  .revenue-last-day strong { font-size: 13px; }
+  .daily-revenue-heading span,
+  .daily-revenue-row span,
+  .daily-revenue-row small,
+  .revenue-last-day span,
+  .chart-legend { font-size: 11px; }
+  .chart-y-labels,
+  .chart-x-labels { font-size: 9px; }
+  th { font-size: 11px; }
+  td,
+  .data-panel td,
+  #page-products .data-panel td,
+  #page-debts .data-panel td,
+  .overview-debt-table td { font-size: 13px; }
+  .product-cell strong,
+  #page-products .product-cell strong { font-size: 14px; }
+  .product-cell small,
+  #page-products .product-cell small { font-size: 12px; }
+  .stock-badge,
+  .status-badge,
+  #page-products .stock-badge,
+  #page-debts .debt-customer-button strong { font-size: 12px; }
+  .pagination-summary,
+  .pagination-button,
+  .result-count,
+  .button,
+  .text-button,
+  .form-field label,
+  .unit-intro p,
+  .unit-card strong,
+  .unit-card small,
+  .debt-chart-customer,
+  .debt-chart-row > strong,
+  .debt-details-summary,
+  .page-footer { font-size: 12px; }
+  .dialog-heading h2 { font-size: 22px; }
+  .search-box input,
+  .select-small,
+  .filter-select,
+  .form-field input,
+  .form-field select,
+  .form-field textarea,
+  .order-line-row select,
+  .order-line-row input,
+  .order-product-search,
+  .upload-button { font-size: 16px; }
+  .order-product-result strong { font-size: 14px; }
+  .order-product-result small,
+  .order-product-empty,
+  .order-product-hint,
+  .order-summary span { font-size: 12px; }
+  .order-summary strong { font-size: 14px; }
+  .app-dialog .upload-button { font-size: 12px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
